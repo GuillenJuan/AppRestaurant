@@ -1,0 +1,16 @@
+INSERT INTO restaurante_db.cliente (cliente_nombre, cliente_email, cliente_telefono) VALUES
+('Laura Sánchez', 'laura.sanchez@example.com', '3001234567'),
+('Carlos Ramírez', 'carlos.ramirez@example.com', '3017654321'),
+('Andrea Torres', 'andrea.torres@example.com', '3023456789'),
+('Juan Gómez', 'juan.gomez@example.com', '3039876543'),
+('María Rodríguez', 'maria.rodriguez@example.com', '3041112233'),
+('Sofía Morales', 'sofia.morales@example.com', '3053344556'),
+('Luis Herrera', 'luis.herrera@example.com', '3066677889'),
+('Camila Ríos', 'camila.rios@example.com', '3078899001'),
+('Esteban López', 'esteban.lopez@example.com', '3085566778'),
+('Valentina Ruiz', 'valentina.ruiz@example.com', '3091122334'),
+('Diego Pineda', 'diego.pineda@example.com', '3104455667'),
+('Isabella Gil', 'isabella.gil@example.com', '3117788990'),
+('Mateo Duarte', 'mateo.duarte@example.com', '3129900112'),
+('Gabriela Castillo', 'gabriela.castillo@example.com', '3132233445'),
+('Daniel Vargas', 'daniel.vargas@example.com', '3145566771');

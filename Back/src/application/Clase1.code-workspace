@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../../../.."
+		},
+		{
+			"path": "../../../../../../../OneDrive/Imágenes/Auto Planillas/Scripts planillas"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Patrones"
+	}
+}
